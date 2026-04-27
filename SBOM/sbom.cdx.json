@@ -1,0 +1,202 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/devexp-db/docbook-utils"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "docbook-utils",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "docbook-utils"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.6.15-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b3ba062ef6a79fab8a2bab7deb348d2b27a49b84894957867e1a435a686d9cca"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e66f079d528011b8f0b9b9da860a1aa084e596286e82144df2704a46062d0cb3"
+        }
+      ],
+      "purl": "pkg:rpm/docbook-utils@0.6.15-1",
+      "type": "library",
+      "version": "0.6.15-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "154b120dd897d6411a55e5a2833044807eaf31a61412df601384be6fd101ed8f"
+        }
+      ],
+      "name": "docbook-utils-0.6.15.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/devexp-db/docbook-utils/releases/download/v0.6.15/docbook-utils-0.6.15.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "docbook-utils-0.6.15.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "10b9c29ad659cce5036871a6e85598fd33cc52c0c38cf059eeb485382a5d90d7"
+        }
+      ],
+      "name": "db2html",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/docbook-utils/raw/rawhide/f/db2html"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "db2html"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fc6055bc4d785c6560917e3981b28cf8606c87c6663ce3c47d108e04153c1c8a"
+        }
+      ],
+      "name": "gdp-both.dsl",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/docbook-utils/raw/rawhide/f/gdp-both.dsl"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gdp-both.dsl"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2850a8c841a9e2ff20708169e19f69161dbb2da3eb38d9036ca721fe6c45c76d"
+        }
+      ],
+      "name": "docbook2man-spec.pl",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/docbook-utils/raw/rawhide/f/docbook2man-spec.pl"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "docbook2man-spec.pl"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/devexp-db/docbook-utils"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "docbook-utils",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "docbook-utils"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.6.15-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b3ba062ef6a79fab8a2bab7deb348d2b27a49b84894957867e1a435a686d9cca"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e66f079d528011b8f0b9b9da860a1aa084e596286e82144df2704a46062d0cb3"
+        }
+      ],
+      "purl": "pkg:rpm/docbook-utils@0.6.15-1",
+      "type": "library",
+      "version": "0.6.15-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

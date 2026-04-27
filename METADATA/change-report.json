@@ -1,0 +1,66 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "docbook-utils",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.6.15-1",
+        "old": "0.6.15-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "docbook-utils",
+        "old": "docbook-utils"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.6.15",
+        "old": "0.6.15"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 4,
+      "old_total": 4,
+      "removed": [],
+      "unchanged": [
+        "db2html",
+        "docbook-utils-0.6.15.tar.xz",
+        "docbook2man-spec.pl",
+        "gdp-both.dsl"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "b3ba062ef6a79fab8a2bab7deb348d2b27a49b84894957867e1a435a686d9cca",
+      "exists_in_core": true,
+      "new_sha256": "b3ba062ef6a79fab8a2bab7deb348d2b27a49b84894957867e1a435a686d9cca",
+      "old_lock_sha256": "b3ba062ef6a79fab8a2bab7deb348d2b27a49b84894957867e1a435a686d9cca"
+    },
+    "spec_file": "docbook-utils.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "docbook-utils",
+  "run_id": "20260427T175349Z"
+}

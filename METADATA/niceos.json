@@ -1,0 +1,161 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:devexp-db:docbook-utils:*:*:*:*:*:*:*:*",
+      "reason": "github devexp-db/docbook-utils"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:docbook-utils:docbook-utils:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "docbook-style-dsssl",
+      "make",
+      "openjade",
+      "perl",
+      "perl-SGMLSpm"
+    ],
+    "Obsoletes": [
+      "stylesheets < 0.6.15-1",
+      "stylesheets-db2pdf <= 0.6.15-1"
+    ],
+    "Provides": [
+      "stylesheets = 0.6.15-1",
+      "stylesheets-db2pdf = 0.6.15-1"
+    ],
+    "Requires": [
+      "docbook-dtds",
+      "docbook-style-dsssl >= 1.72",
+      "docbook-utils = 0.6.15",
+      "gawk",
+      "grep",
+      "perl-SGMLSpm >= 1.03ii",
+      "texlive-openvas-pdfdeps",
+      "text-www-browser",
+      "which"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/docbook-utils@0.6.15-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "e66f079d528011b8f0b9b9da860a1aa084e596286e82144df2704a46062d0cb3",
+  "metadata_format": 2,
+  "package_dir": "docbook-utils",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/docbook-utils.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "docbook-utils-0.6.15.tar.xz",
+        "gost12": "bd835caf72977ddc7c0240dc69c852b3da6e4abb88870411a2a919681834c55b",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "docbook-utils-0.6.15.tar.xz",
+        "remote_url": "https://github.com/devexp-db/docbook-utils/releases/download/v0.6.15/docbook-utils-0.6.15.tar.xz",
+        "sha256": "154b120dd897d6411a55e5a2833044807eaf31a61412df601384be6fd101ed8f",
+        "size": 95852,
+        "token": "https://github.com/devexp-db/docbook-utils/releases/download/v0.6.15/docbook-utils-0.6.15.tar.xz",
+        "wanted": "docbook-utils-0.6.15.tar.xz"
+      },
+      {
+        "dst_name": "db2html",
+        "gost12": "eb63c628ae9610b79918dd11df546a71c0aeab05ba294663d30f3535079f5bfb",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "db2html",
+        "remote_url": "https://src.fedoraproject.org/rpms/docbook-utils/raw/rawhide/f/db2html",
+        "sha256": "10b9c29ad659cce5036871a6e85598fd33cc52c0c38cf059eeb485382a5d90d7",
+        "size": 1291,
+        "token": "https://src.fedoraproject.org/rpms/docbook-utils/raw/rawhide/f/db2html",
+        "wanted": "db2html"
+      },
+      {
+        "dst_name": "gdp-both.dsl",
+        "gost12": "2b12b659de60df467082e2de23d0b810c8dce244d0761188ca6dda21d0c61a67",
+        "index": 2,
+        "kind": "Source",
+        "pool_path": "gdp-both.dsl",
+        "remote_url": "https://src.fedoraproject.org/rpms/docbook-utils/raw/rawhide/f/gdp-both.dsl",
+        "sha256": "fc6055bc4d785c6560917e3981b28cf8606c87c6663ce3c47d108e04153c1c8a",
+        "size": 27803,
+        "token": "https://src.fedoraproject.org/rpms/docbook-utils/raw/rawhide/f/gdp-both.dsl",
+        "wanted": "gdp-both.dsl"
+      },
+      {
+        "dst_name": "docbook2man-spec.pl",
+        "gost12": "fb522bf0ea3a175c1fe803b1c0bb550468e37d9c2365b77dc3a1496d11d58586",
+        "index": 3,
+        "kind": "Source",
+        "pool_path": "docbook2man-spec.pl",
+        "remote_url": "https://src.fedoraproject.org/rpms/docbook-utils/raw/rawhide/f/docbook2man-spec.pl",
+        "sha256": "2850a8c841a9e2ff20708169e19f69161dbb2da3eb38d9036ca721fe6c45c76d",
+        "size": 39576,
+        "token": "https://src.fedoraproject.org/rpms/docbook-utils/raw/rawhide/f/docbook2man-spec.pl",
+        "wanted": "docbook2man-spec.pl"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 4,
+    "total": 4
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.6.15-1",
+    "gost12": "ea9cbeffcd2ecc1a8e99767cc950835ed909781d070b05f3601ca25be9e471d0",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "docbook-utils",
+    "preprocessed_sha256": "35c06ba43944a0c3f5d630aaa14656598652f8ee7a974a1afbbde465d85f4756",
+    "release": "1",
+    "sha256": "b3ba062ef6a79fab8a2bab7deb348d2b27a49b84894957867e1a435a686d9cca",
+    "summary": "DocBook document conversion and management utilities",
+    "url": "https://github.com/devexp-db/docbook-utils",
+    "version": "0.6.15"
+  },
+  "upstream_hints": {
+    "github": [
+      "devexp-db/docbook-utils"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "src.fedoraproject.org"
+    ]
+  }
+}
